@@ -1,8 +1,85 @@
 {
-  "lastUpdated": "2026-11-29T16:44:48.297Z",
+  "lastUpdated": "2026-11-30T20:51:21.940Z",
   "source": "api",
   "itemCount": 500,
   "items": [
+    {
+      "id": "582067",
+      "title": "Generally Available: Major Version Upgrade Validation for 8.0 to 8.4 – Azure Database for MySQL",
+      "description": "Adds validation to major version upgrades from MySQL 8.0 to 8.4 so problems are caught before the upgrade starts, not during it. The checks look for things 8.4 no longer supports, such as removed or changed server parameters, the mysql_native_password authentication method (removed in 8.4), and cipher settings 8.4 no longer accepts. Each finding comes with a clear severity and a recommended fix. This lowers the rate of failed upgrades and unplanned downtime, and makes it easier for you to move off 8.0 before 8.0 extended support billing starts on 1 February 2027. Learn more.",
+      "url": "https://azure.microsoft.com/updates?id=582067",
+      "publishedAt": "2026-11-30T19:59:11.192Z",
+      "updatedAt": "2026-11-30T19:59:11.192Z",
+      "status": "ga",
+      "categories": [
+        "Databases"
+      ],
+      "services": [
+        "Azure Database for MySQL"
+      ],
+      "updateTypes": [
+        "Feature"
+      ],
+      "gaDate": "2026-11",
+      "previewDate": null,
+      "tags": [
+        "databases",
+        "azure database for mysql",
+        "feature"
+      ]
+    },
+    {
+      "id": "582247",
+      "title": "Public Preview: IPv6 support for Azure Storage",
+      "description": "Azure Storage now supports IPv6 in public preview in all public Azure regions. You can publish dedicated IPv6 endpoints for your storage accounts, so IPv6-capable applications and devices can connect natively without translation gateways or proxies. Your existing IPv4 endpoints don't change. IPv6 support is available in public preview for Azure Blob, Azure Files, Azure Table, and Azure Queue when you use the REST APIs or Azure Storage SDKs. There's no cost to enable IPv6 support. Standard transaction costs apply for your storage account type. Learn more: Blog Documentation",
+      "url": "https://azure.microsoft.com/updates?id=582247",
+      "publishedAt": "2026-11-30T19:57:41.983Z",
+      "updatedAt": "2026-11-30T19:57:41.983Z",
+      "status": "preview",
+      "categories": [
+        "Storage"
+      ],
+      "services": [
+        "Azure Blob Storage",
+        "Azure Files"
+      ],
+      "updateTypes": [
+        "Feature"
+      ],
+      "gaDate": null,
+      "previewDate": "2026-11",
+      "tags": [
+        "storage",
+        "azure blob storage",
+        "azure files",
+        "feature"
+      ]
+    },
+    {
+      "id": "582307",
+      "title": "Announcing: Azure File Sync in Australia Central, Australia Central 2, Austria East, Chile Central, Denmark East and Mexico Central",
+      "description": "Azure File Sync enables seamless tiering of data from on-premises Windows Servers to Azure Files for hybrid use cases and simplified migration. It also enables you to leverage the performance, flexibility and compatibility of your on-premises Windows file server while leveraging the scale and cost effectiveness of Azure Files. The expansion into Australia Central, Australia Central 2, Austria East, Chile Central, Denmark East and Mexico Central brings the service closer to organizations in these regions, offering lower latency, better performance, and support for local data residency requireme",
+      "url": "https://azure.microsoft.com/updates?id=582307",
+      "publishedAt": "2026-11-30T17:41:29.146Z",
+      "updatedAt": "2026-11-30T17:41:29.146Z",
+      "status": "update",
+      "categories": [
+        "Storage"
+      ],
+      "services": [
+        "Azure Files"
+      ],
+      "updateTypes": [
+        "Announcement"
+      ],
+      "gaDate": null,
+      "previewDate": null,
+      "tags": [
+        "storage",
+        "azure files",
+        "announcement"
+      ]
+    },
     {
       "id": "582326",
       "title": "Public Preview: ECMP Nexthop",
@@ -13581,87 +13658,6 @@
         "analytics",
         "azure databricks",
         "feature"
-      ]
-    },
-    {
-      "id": "565733",
-      "title": "Generally Available: Azure Databricks native read access to Microsoft OneLake",
-      "description": "Azure Databricks now supports native read access to data stored in Microsoft OneLake through Unity Catalog. This capability is generally available. Customers can query and analyze data directly in OneLake without moving or copying data, enabling faster access to insights while simplifying cross-platform data access and governance. Learn more.",
-      "url": "https://azure.microsoft.com/updates?id=565733",
-      "publishedAt": "2026-06-17T18:00:18.767Z",
-      "updatedAt": "2026-06-17T18:00:18.767Z",
-      "status": "ga",
-      "categories": [
-        "AI + machine learning",
-        "Analytics"
-      ],
-      "services": [
-        "Azure Databricks"
-      ],
-      "updateTypes": [
-        "Feature"
-      ],
-      "gaDate": "2026-06",
-      "previewDate": null,
-      "tags": [
-        "ai + machine learning",
-        "analytics",
-        "azure databricks",
-        "feature"
-      ]
-    },
-    {
-      "id": "566145",
-      "title": "Public Preview: Azure Migrate – GitHub Copilot Modernization integration for at scale code assessments",
-      "description": "Azure Migrate now integrates with GitHub Copilot Modernization (public preview) to deliver at scale code insights. This capability brings together Azure Migrate’s portfolio-level discovery and assessment with GitHub Copilot’s context-aware code analysis. The shared workflow helps migration admins and app developers collaborate more effectively while adhering to organizational security guidelines. Teams can assess multiple applications at once, evaluate Azure compatibility, and make informed refactor-versus-replatform decisions. They can also act on code-fix recommendations and effort estimates",
-      "url": "https://azure.microsoft.com/updates?id=566145",
-      "publishedAt": "2026-06-17T18:00:18.767Z",
-      "updatedAt": "2026-06-17T18:00:18.767Z",
-      "status": "preview",
-      "categories": [
-        "Management and governance",
-        "Migration"
-      ],
-      "services": [
-        "Azure Migrate"
-      ],
-      "updateTypes": [
-        "Feature"
-      ],
-      "gaDate": null,
-      "previewDate": "2026-06",
-      "tags": [
-        "management and governance",
-        "migration",
-        "azure migrate",
-        "feature"
-      ]
-    },
-    {
-      "id": "565487",
-      "title": "Generally Available: ICMP Support for Azure Standard V2 NAT Gateway",
-      "description": "Azure StandardV2 NAT Gateway now supports outbound ICMP Echo Request and Echo Reply traffic, enabling customers to use tools such as ping to quickly validate outbound connectivity and troubleshoot network issues from workloads behind StandardV2 NAT Gateway. This support extends to IPv4 and IPv6 for existing and new StandardV2 SKU NAT Gateways. Learn more: ICMP Ping Support through Azure NAT Gateway Azure NAT Gateway overview Troubleshoot Azure NAT Gateway",
-      "url": "https://azure.microsoft.com/updates?id=565487",
-      "publishedAt": "2026-06-17T16:30:04.653Z",
-      "updatedAt": "2026-06-17T16:30:04.653Z",
-      "status": "ga",
-      "categories": [
-        "Networking"
-      ],
-      "services": [
-        "Azure NAT Gateway"
-      ],
-      "updateTypes": [
-        "Feature",
-        "Services"
-      ],
-      "gaDate": "2026-06",
-      "previewDate": null,
-      "tags": [
-        "networking",
-        "azure nat gateway",
-        "feature",
-        "services"
       ]
     }
   ]
