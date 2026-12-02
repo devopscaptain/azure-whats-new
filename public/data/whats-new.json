@@ -1,8 +1,87 @@
 {
-  "lastUpdated": "2026-11-30T20:51:21.940Z",
+  "lastUpdated": "2026-12-02T05:25:57.534Z",
   "source": "api",
   "itemCount": 500,
   "items": [
+    {
+      "id": "582081",
+      "title": "Generally Available: Azure Database for MySQL Flexible Server in India South Central",
+      "description": "Azure Database for MySQL Flexible Server is now generally available in the new India South Central Azure region. Customers in India get a new in-country region to place managed MySQL workloads closer to their users, with more options for data residency and resilience. The work covers regional buildout, the post-buildout setup steps, and feature sign-offs so the service's features work in the region from launch. Learn more.",
+      "url": "https://azure.microsoft.com/updates?id=582081",
+      "publishedAt": "2026-12-01T17:26:20.338Z",
+      "updatedAt": "2026-12-01T17:26:20.338Z",
+      "status": "ga",
+      "categories": [
+        "Databases"
+      ],
+      "services": [
+        "Azure Database for MySQL"
+      ],
+      "updateTypes": [
+        "Feature"
+      ],
+      "gaDate": "2026-11",
+      "previewDate": null,
+      "tags": [
+        "databases",
+        "azure database for mysql",
+        "feature"
+      ]
+    },
+    {
+      "id": "582185",
+      "title": "Public Preview: PITR Immutability",
+      "description": "PITR Immutability enhances data protection in Azure Database for PostgreSQL by preventing point-in-time recovery backups from being deleted or modified during the configured retention period, helping ensure your backups remain available when you need them. Learn more.",
+      "url": "https://azure.microsoft.com/updates?id=582185",
+      "publishedAt": "2026-11-30T22:16:45.781Z",
+      "updatedAt": "2026-11-30T22:16:45.781Z",
+      "status": "preview",
+      "categories": [
+        "Databases",
+        "Hybrid + multicloud"
+      ],
+      "services": [
+        "Azure Database for PostgreSQL"
+      ],
+      "updateTypes": [
+        "Feature"
+      ],
+      "gaDate": null,
+      "previewDate": "2026-11",
+      "tags": [
+        "databases",
+        "hybrid + multicloud",
+        "azure database for postgresql",
+        "feature"
+      ]
+    },
+    {
+      "id": "582195",
+      "title": "Generally Available: Support for Up to Four Geo-Replicas with Hyperscale",
+      "description": "Azure SQL Database Hyperscale now supports up to four geo-replicas to provide more flexibility for disaster recovery, regional scale-out, and migration scenarios. Learn more.",
+      "url": "https://azure.microsoft.com/updates?id=582195",
+      "publishedAt": "2026-11-30T21:03:47.322Z",
+      "updatedAt": "2026-11-30T21:03:47.322Z",
+      "status": "ga",
+      "categories": [
+        "Databases",
+        "Hybrid + multicloud"
+      ],
+      "services": [
+        "Azure SQL Database"
+      ],
+      "updateTypes": [
+        "Feature"
+      ],
+      "gaDate": "2026-11",
+      "previewDate": null,
+      "tags": [
+        "databases",
+        "hybrid + multicloud",
+        "azure sql database",
+        "feature"
+      ]
+    },
     {
       "id": "582067",
       "title": "Generally Available: Major Version Upgrade Validation for 8.0 to 8.4 – Azure Database for MySQL",
@@ -13581,83 +13660,6 @@
         "azure kubernetes service (aks)",
         "feature",
         "services"
-      ]
-    },
-    {
-      "id": "565480",
-      "title": "Generally Available: Azure NetApp Files migration assistant",
-      "description": "Azure NetApp Files migration assistant (with SnapMirror) provides efficient and cost-effective data migration leveraging ONTAP's built-in replication engine for seamless transition from on-premises or CVO/other cloud providers to Azure NetApp Files (ANF). This feature offers benefits aligned with the goal to accelerate and simplify migrations of business-critical applications and data to Azure. The feature is now available in Azure Portal and API experiences,and is now Generally Available in all regions. Key Benefits Storage-efficient data transfer that reduces network transfer costs for both ",
-      "url": "https://azure.microsoft.com/updates?id=565480",
-      "publishedAt": "2026-06-23T20:15:55.325Z",
-      "updatedAt": "2026-06-23T20:15:55.325Z",
-      "status": "preview",
-      "categories": [
-        "Storage"
-      ],
-      "services": [
-        "Azure NetApp Files"
-      ],
-      "updateTypes": [
-        "Feature"
-      ],
-      "gaDate": "2026-06",
-      "previewDate": null,
-      "tags": [
-        "storage",
-        "azure netapp files",
-        "feature"
-      ]
-    },
-    {
-      "id": "503883",
-      "title": "Retirement: Azure VMware Solution AV36 Node Retirement now on August 30, 2027",
-      "description": "UPDATED: Microsoft announced the retirement of the AV36 node type on June 30, 2028, that date has changed to align with VMware’s roadmap. Broadcom will end support for the current AV36 version with vSphere 8 on September 30, 2027, and the AV36 SKU is not compatible with VMware Cloud Foundation (VCF) 9, the next-generation platform. As part of this transition, and now to align with the AVS License-include service retirement on August 30, 2027, all AV36 SDDCs will be retired after August 30, 2027, regardless of individual RI expiration dates. On August 31, 2027, these SDDCs will no longer be acc",
-      "url": "https://azure.microsoft.com/updates?id=503883",
-      "publishedAt": "2025-09-27T00:30:39.857Z",
-      "updatedAt": "2026-06-22T16:30:01.858Z",
-      "status": "retiring",
-      "categories": [
-        "Compute"
-      ],
-      "services": [
-        "Azure VMware Solution"
-      ],
-      "updateTypes": [
-        "Retirements"
-      ],
-      "gaDate": null,
-      "previewDate": null,
-      "tags": [
-        "compute",
-        "azure vmware solution",
-        "retirements"
-      ]
-    },
-    {
-      "id": "565706",
-      "title": "Public Preview: Azure Databricks natively storing data in Microsoft OneLake",
-      "description": "Azure Databricks can now natively write managed Delta tables to Microsoft OneLake. This capability enables customers to use OneLake as a unified storage layer for Azure Databricks workloads without managing separate storage accounts. By storing data directly in OneLake, organizations can maintain a single copy of data that can be accessed across Microsoft Fabric and Azure Databricks, reducing duplication and simplifying data management. Learn more.",
-      "url": "https://azure.microsoft.com/updates?id=565706",
-      "publishedAt": "2026-06-17T18:00:18.767Z",
-      "updatedAt": "2026-06-17T18:00:18.767Z",
-      "status": "preview",
-      "categories": [
-        "AI + machine learning",
-        "Analytics"
-      ],
-      "services": [
-        "Azure Databricks"
-      ],
-      "updateTypes": [
-        "Feature"
-      ],
-      "gaDate": null,
-      "previewDate": "2026-06",
-      "tags": [
-        "ai + machine learning",
-        "analytics",
-        "azure databricks",
-        "feature"
       ]
     }
   ]
