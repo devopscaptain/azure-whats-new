@@ -1,8 +1,33 @@
 {
-  "lastUpdated": "2026-12-02T05:25:57.534Z",
+  "lastUpdated": "2026-12-03T09:51:18.509Z",
   "source": "api",
   "itemCount": 500,
   "items": [
+    {
+      "id": "582395",
+      "title": "Public Preview: Shared capacity in Azure Virtual Network routing appliance",
+      "description": "Shared capacity for Azure Virtual Network routing appliance is now available in public preview, enabling customers to share provisioned network bandwidth across multiple routing appliances within the same Azure region. Instead of reserving dedicated bandwidth for each appliance, customers can configure a shared capacity provider and associate multiple consumer appliances with it. Shared capacity helps customers scale large networking deployments more efficiently by improving bandwidth utilization, reducing unused capacity reservations, and simplifying regional capacity management. A single cap",
+      "url": "https://azure.microsoft.com/updates?id=582395",
+      "publishedAt": "2026-12-02T17:19:07.549Z",
+      "updatedAt": "2026-12-02T17:19:07.549Z",
+      "status": "preview",
+      "categories": [
+        "Networking"
+      ],
+      "services": [
+        "Virtual Network"
+      ],
+      "updateTypes": [
+        "Feature"
+      ],
+      "gaDate": null,
+      "previewDate": "2026-11",
+      "tags": [
+        "networking",
+        "virtual network",
+        "feature"
+      ]
+    },
     {
       "id": "582081",
       "title": "Generally Available: Azure Database for MySQL Flexible Server in India South Central",
@@ -13625,41 +13650,6 @@
         "management and governance",
         "azure blueprints",
         "retirements"
-      ]
-    },
-    {
-      "id": "566516",
-      "title": "Public Preview: Application Gateway for Containers – Inference gateway",
-      "description": "Application Gateway for Containers is extending its ingress gateway feature set with new AI gateway capabilities. The new inference gateway capability brings the Kubernetes Gateway API Inference Extension to Application Gateway for Containers, enabling load and model-aware routing for self-hosted generative AI workloads on AKS. Application Gateway for Containers' inference gateway capability is purpose-built for serving LLMs and other inference workloads, routing requests based on model server signals rather than generic load balancing — improving Time to First Token (TTFT) and reducing timeou",
-      "url": "https://azure.microsoft.com/updates?id=566516",
-      "publishedAt": "2026-06-24T19:00:43.412Z",
-      "updatedAt": "2026-06-24T19:00:43.412Z",
-      "status": "preview",
-      "categories": [
-        "Networking",
-        "Security",
-        "Compute",
-        "Containers"
-      ],
-      "services": [
-        "Application Gateway",
-        "Azure Kubernetes Service (AKS)"
-      ],
-      "updateTypes": [
-        "Feature",
-        "Services"
-      ],
-      "gaDate": null,
-      "previewDate": "2026-06",
-      "tags": [
-        "networking",
-        "security",
-        "compute",
-        "containers",
-        "application gateway",
-        "azure kubernetes service (aks)",
-        "feature",
-        "services"
       ]
     }
   ]
