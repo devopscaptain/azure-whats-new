@@ -1,8 +1,60 @@
 {
-  "lastUpdated": "2026-12-03T09:51:18.509Z",
+  "lastUpdated": "2026-12-04T16:39:45.301Z",
   "source": "api",
   "itemCount": 500,
   "items": [
+    {
+      "id": "582734",
+      "title": "Generally Available: Configure server information exposure in Azure Application Gateway",
+      "description": "Azure Application Gateway now lets you disable gateway-identifying information in the Server HTTP response header and default error pages. This capability gives customers greater control over the infrastructure details exposed to clients, helping align Application Gateway configurations with their security requirements. You can manage this setting through the Azure portal, Azure PowerShell, or REST API. Learn more.",
+      "url": "https://azure.microsoft.com/updates?id=582734",
+      "publishedAt": "2026-12-03T19:21:32.328Z",
+      "updatedAt": "2026-12-03T19:21:32.328Z",
+      "status": "ga",
+      "categories": [],
+      "services": [],
+      "updateTypes": [
+        "Feature"
+      ],
+      "gaDate": "2026-12",
+      "previewDate": null,
+      "tags": [
+        "feature"
+      ]
+    },
+    {
+      "id": "582683",
+      "title": "Public Preview: Managed At-Scale OpenTelemetry Data Collection using Azure Monitor pipeline",
+      "description": "Managed collection of OpenTelemetry (OTel) data at scale is now available in public preview in Azure Monitor pipeline. OpenTelemetry gives teams a common standard for instrumentation, but collecting that telemetry at scale has typically meant running and maintaining the open-source OpenTelemetry Collector or a third-party collector. Azure Monitor pipeline provides a Microsoft-managed path from OTel instrumentation, to at-scale data collection, to analysis in Azure Monitor. With this preview, you can: 1) Collect OTel logs, metrics and traces at scale through Azure Monitor pipeline and send them",
+      "url": "https://azure.microsoft.com/updates?id=582683",
+      "publishedAt": "2026-12-03T17:00:34.336Z",
+      "updatedAt": "2026-12-03T17:00:34.336Z",
+      "status": "preview",
+      "categories": [
+        "DevOps",
+        "Management and governance"
+      ],
+      "services": [
+        "Azure Monitor"
+      ],
+      "updateTypes": [
+        "Management",
+        "Open Source",
+        "SDK and Tools",
+        "Feature"
+      ],
+      "gaDate": null,
+      "previewDate": "2026-11",
+      "tags": [
+        "devops",
+        "management and governance",
+        "azure monitor",
+        "management",
+        "open source",
+        "sdk and tools",
+        "feature"
+      ]
+    },
     {
       "id": "582395",
       "title": "Public Preview: Shared capacity in Azure Virtual Network routing appliance",
@@ -13598,58 +13650,6 @@
         "storage",
         "azure blob storage",
         "sdk and tools"
-      ]
-    },
-    {
-      "id": "563481",
-      "title": "Generally Available: Toolboxes in Microsoft Foundry",
-      "description": "Microsoft Foundry brings Toolboxes to GA, providing a unified endpoint to invoke the most-used tools in prompt agents and callable outside of prompt agents. Today every agent team hand-assembles its own tool list to solve the same tasks, with no shared artifact to reuse across agents and no agreed way to consume a set of governed tools. Toolboxes provide that artifact: a curated, governed bundle of tools built once in the Foundry portal or in code, configured with governance policies, and reusable across an organization. The tools agents need span MCP servers, REST APIs, skills, and connectors",
-      "url": "https://azure.microsoft.com/updates?id=563481",
-      "publishedAt": "2026-06-30T19:00:51.204Z",
-      "updatedAt": "2026-06-30T19:00:51.204Z",
-      "status": "ga",
-      "categories": [
-        "AI + machine learning"
-      ],
-      "services": [
-        "Microsoft Foundry"
-      ],
-      "updateTypes": [
-        "Microsoft Build",
-        "Feature"
-      ],
-      "gaDate": "2026-06",
-      "previewDate": null,
-      "tags": [
-        "ai + machine learning",
-        "microsoft foundry",
-        "microsoft build",
-        "feature"
-      ]
-    },
-    {
-      "id": "564806",
-      "title": "Retirement: Migrate from Azure Blueprints by January 31, 2027",
-      "description": "In September 2023, we announced Azure Blueprints would retire on July 11, 2026. We're extending that timeline to January 31, 2027, with phased retirement beginning July 31, 2026. What's changing? July 31, 2026, you won't be able to create new blueprint definitions and versions. October 31, 2026, you won't be able to modify blueprint definitions or create new blueprint assignments. December 31, 2026, you won't be able to modify existing blueprint assignments. When Azure Blueprints retires on January 31, 2027: The API will no longer respond. Azure CLI and PowerShell commands will stop functionin",
-      "url": "https://azure.microsoft.com/updates?id=564806",
-      "publishedAt": "2026-06-25T16:00:03.105Z",
-      "updatedAt": "2026-06-25T16:00:03.105Z",
-      "status": "retiring",
-      "categories": [
-        "Management and governance"
-      ],
-      "services": [
-        "Azure Blueprints"
-      ],
-      "updateTypes": [
-        "Retirements"
-      ],
-      "gaDate": null,
-      "previewDate": null,
-      "tags": [
-        "management and governance",
-        "azure blueprints",
-        "retirements"
       ]
     }
   ]
