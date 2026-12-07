@@ -1,8 +1,99 @@
 {
-  "lastUpdated": "2026-12-06T16:50:32.871Z",
+  "lastUpdated": "2026-12-07T21:27:01.337Z",
   "source": "api",
   "itemCount": 500,
   "items": [
+    {
+      "id": "582748",
+      "title": "Generally Available: Post-quantum TLS key exchange for Azure App Service and Azure Functions",
+      "description": "Azure App Service and Azure Functions are rolling out post-quantum TLS protection in public Azure. Compatible TLS 1.3 clients automatically negotiate the hybrid X25519MLKEM768 key exchange, combining classical X25519 with post-quantum ML-KEM-768. The rollout applies to Web Apps and Azure Functions apps hosted on App Service infrastructure. Azure Functions on Azure Container Apps are not included. No application or platform configuration changes or new certificates are required. Clients that do not support the hybrid group continue to use classical key exchange. Availability may vary by region ",
+      "url": "https://azure.microsoft.com/updates?id=582748",
+      "publishedAt": "2026-12-07T18:20:41.570Z",
+      "updatedAt": "2026-12-07T18:20:41.570Z",
+      "status": "ga",
+      "categories": [
+        "Compute",
+        "Mobile",
+        "Web",
+        "Containers",
+        "Internet of Things"
+      ],
+      "services": [
+        "App Service",
+        "Azure Functions"
+      ],
+      "updateTypes": [
+        "Feature",
+        "Post Quantum Crypto"
+      ],
+      "gaDate": "2026-11",
+      "previewDate": null,
+      "tags": [
+        "compute",
+        "mobile",
+        "web",
+        "containers",
+        "internet of things",
+        "app service",
+        "azure functions",
+        "feature",
+        "post quantum crypto"
+      ]
+    },
+    {
+      "id": "582502",
+      "title": "Public Preview: Submit Databricks support cases directly from Azure Databricks workspaces",
+      "description": "Customers who meet the prerequisites can now open a support case with Databricks directly from their Azure Databricks workspace, using the Get support form. The feature is in Public Preview and is currently available in global Azure public regions only. The form fills in workspace and issue details automatically and attaches diagnostic files for the affected resources, such as clusters, job runs, and SQL warehouses. When a job, pipeline, or query fails, time spent gathering logs and explaining context delays the fix. By capturing the right details up front, Get support helps Databricks Support",
+      "url": "https://azure.microsoft.com/updates?id=582502",
+      "publishedAt": "2026-12-07T17:34:29.979Z",
+      "updatedAt": "2026-12-07T17:34:29.979Z",
+      "status": "preview",
+      "categories": [
+        "AI + machine learning",
+        "Analytics"
+      ],
+      "services": [
+        "Azure Databricks"
+      ],
+      "updateTypes": [
+        "Feature"
+      ],
+      "gaDate": null,
+      "previewDate": "2026-12",
+      "tags": [
+        "ai + machine learning",
+        "analytics",
+        "azure databricks",
+        "feature"
+      ]
+    },
+    {
+      "id": "578291",
+      "title": "Generally Available: Terraform support for Azure HorizonDB",
+      "description": "Azure HorizonDB adds native support in the Azure Provider for Terraform, enabling you to provision and manage HorizonDB resources using declarative infrastructure-as-code workflows. With this support, you can: Define supported Azure HorizonDB resources and configurations using HashiCorp Configuration Language (HCL). Create, read, update, and delete supported HorizonDB resources through standard Terraform workflows. Incorporate HorizonDB deployments into reusable modules and automated CI/CD pipelines. Review planned infrastructure changes before deployment and manage resource configuration thro",
+      "url": "https://azure.microsoft.com/updates?id=578291",
+      "publishedAt": "2026-12-07T16:52:26.767Z",
+      "updatedAt": "2026-12-07T16:52:26.767Z",
+      "status": "ga",
+      "categories": [
+        "Databases"
+      ],
+      "services": [
+        "Azure HorizonDB"
+      ],
+      "updateTypes": [
+        "Microsoft Ignite",
+        "Feature"
+      ],
+      "gaDate": "2026-12",
+      "previewDate": null,
+      "tags": [
+        "databases",
+        "azure horizondb",
+        "microsoft ignite",
+        "feature"
+      ]
+    },
     {
       "id": "582734",
       "title": "Generally Available: Configure server information exposure in Azure Application Gateway",
@@ -13569,87 +13660,6 @@
         "ai + machine learning",
         "microsoft foundry",
         "feature"
-      ]
-    },
-    {
-      "id": "565758",
-      "title": "Public Preview: Instant Access via application consistent restore points",
-      "description": "Azure introduces Instant Access for VM Restore Points, enabling you to restore disks immediately after a restore point is created—without waiting for background data replication. Key benefits: Faster recovery (lower RTO): Restore disks instantly—no wait for data hydration. High performance from the start: Restored disks are usable immediately while data copies in the background. Consistent recovery: Application-consistent restore points ensure reliable recovery across all VM disks. Flexible controls: Enable Instant Access and configure duration per restore point or collection. How it works: Cr",
-      "url": "https://azure.microsoft.com/updates?id=565758",
-      "publishedAt": "2026-07-01T16:59:39.884Z",
-      "updatedAt": "2026-07-01T16:59:39.884Z",
-      "status": "preview",
-      "categories": [
-        "Storage",
-        "Compute"
-      ],
-      "services": [
-        "Azure Disk Storage",
-        "Virtual Machines"
-      ],
-      "updateTypes": [
-        "Feature"
-      ],
-      "gaDate": null,
-      "previewDate": "2026-06",
-      "tags": [
-        "storage",
-        "compute",
-        "azure disk storage",
-        "virtual machines",
-        "feature"
-      ]
-    },
-    {
-      "id": "566948",
-      "title": "Public Preview: Azure Storage Mover now supports migration from Google Cloud Storage (GCS)",
-      "description": "Azure Storage Mover now supports cloud-to-cloud migration of data from Google Cloud Storage (GCS) to Azure Blob Storage, helping organizations simplify multi-cloud consolidation onto Azure. Using the S3-compatible interface, customers can migrate data from GCS buckets through a fully managed, agentless experience with HMAC credentials stored securely in Azure Key Vault, no custom tooling required. For workloads with strict security and compliance needs, migrations can run over private network connections using Azure Private Link and Private Service Connect, keeping data off the public internet",
-      "url": "https://azure.microsoft.com/updates?id=566948",
-      "publishedAt": "2026-07-01T16:56:50.222Z",
-      "updatedAt": "2026-07-01T16:56:50.222Z",
-      "status": "ga",
-      "categories": [
-        "Migration",
-        "Storage"
-      ],
-      "services": [
-        "Azure Storage Mover"
-      ],
-      "updateTypes": [
-        "Feature"
-      ],
-      "gaDate": null,
-      "previewDate": "2026-06",
-      "tags": [
-        "migration",
-        "storage",
-        "azure storage mover",
-        "feature"
-      ]
-    },
-    {
-      "id": "566895",
-      "title": "Generally Available: Client-side data integrity protections in Azure Blob Storage",
-      "description": "Azure Blob Storage has long supported data integrity validation, starting with MD5 as part of the original HTTP standards and adding CRC64-NVME support in 2019. Today, CRC64-NVME is now integrated into the latest Azure Blob SDKs for.NET, C++, and JavaScript, extending Azure's data integrity protections all the way into client applications. By extending data protection into client applications, customers can verify end-to-end that data written to and read from Blob Storage remains fully intact—byte-for-byte—from the application layer to Azure’s underlying physical storage, using CRC64-NVME chec",
-      "url": "https://azure.microsoft.com/updates?id=566895",
-      "publishedAt": "2026-06-30T20:45:26.190Z",
-      "updatedAt": "2026-06-30T20:45:26.190Z",
-      "status": "ga",
-      "categories": [
-        "Storage"
-      ],
-      "services": [
-        "Azure Blob Storage"
-      ],
-      "updateTypes": [
-        "SDK and Tools"
-      ],
-      "gaDate": "2026-06",
-      "previewDate": null,
-      "tags": [
-        "storage",
-        "azure blob storage",
-        "sdk and tools"
       ]
     }
   ]
