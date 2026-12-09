@@ -1,8 +1,35 @@
 {
-  "lastUpdated": "2026-12-08T20:02:05.899Z",
+  "lastUpdated": "2026-12-09T23:07:03.909Z",
   "source": "api",
   "itemCount": 500,
   "items": [
+    {
+      "id": "582477",
+      "title": "Public Preview: PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL",
+      "description": "We’re excited to announce PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL Flexible Server: azure_ai, pg_diskann, Apache AGE, and pgvector. Together, these extensions help you connect to AI models, generate and work with embeddings, run fast vector searches, and build graph-powered applications - all within PostgreSQL. Learn more.",
+      "url": "https://azure.microsoft.com/updates?id=582477",
+      "publishedAt": "2026-12-09T18:13:23.691Z",
+      "updatedAt": "2026-12-09T18:13:23.691Z",
+      "status": "preview",
+      "categories": [
+        "Databases",
+        "Hybrid + multicloud"
+      ],
+      "services": [
+        "Azure Database for PostgreSQL"
+      ],
+      "updateTypes": [
+        "Feature"
+      ],
+      "gaDate": null,
+      "previewDate": "2026-12",
+      "tags": [
+        "databases",
+        "hybrid + multicloud",
+        "azure database for postgresql",
+        "feature"
+      ]
+    },
     {
       "id": "582662",
       "title": "Generally Available: Microsoft Azure now available from new cloud region in Taiwan",
@@ -13630,31 +13657,6 @@
         "databases",
         "hybrid + multicloud",
         "azure database for postgresql",
-        "feature"
-      ]
-    },
-    {
-      "id": "563331",
-      "title": "Public Preview: Document PII playground sample in Microsoft Foundry NextGen",
-      "description": "Document-based PII detection in Azure AI Language now ships an initial playground experience in the Microsoft Foundry NextGen portal. The playground loads a prepared sample document, runs it through the document-based PII feature, and shows the redacted output side by side with the source so you can see entity categories, confidence scores, and the resulting file fidelity before integrating the API. This first cut focuses on the built-in sample to make first-touch evaluation fast; configuration of your own files and entity selection lands in the upcoming API configuration panel release. The ca",
-      "url": "https://azure.microsoft.com/updates?id=563331",
-      "publishedAt": "2026-07-01T17:04:40.861Z",
-      "updatedAt": "2026-07-01T17:04:40.861Z",
-      "status": "ga",
-      "categories": [
-        "AI + machine learning"
-      ],
-      "services": [
-        "Microsoft Foundry"
-      ],
-      "updateTypes": [
-        "Feature"
-      ],
-      "gaDate": null,
-      "previewDate": "2026-07",
-      "tags": [
-        "ai + machine learning",
-        "microsoft foundry",
         "feature"
       ]
     }
