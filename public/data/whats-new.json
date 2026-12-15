@@ -1,8 +1,35 @@
 {
-  "lastUpdated": "2026-12-13T23:30:13.761Z",
+  "lastUpdated": "2026-12-15T04:32:09.260Z",
   "source": "api",
   "itemCount": 500,
   "items": [
+    {
+      "id": "580100",
+      "title": "Generally Available: Azure Database for PostgreSQL storage autogrow for Premium SSD v2",
+      "description": "Azure Database for PostgreSQL now offers storage autogrow for Premium SSD v2, helping you accommodate growing data volumes without manually resizing storage or interrupting your workload. Unlike Premium SSD, which doubles storage capacity with each automatic increase, Premium SSD v2 lets you tune the percentage of currently allocated storage added during each growth event. This finer control helps you match capacity increases to your workload while reducing unnecessary overprovisioning You can also define a maximum total storage size, giving you a clear upper limit on automatic capacity growth",
+      "url": "https://azure.microsoft.com/updates?id=580100",
+      "publishedAt": "2026-12-14T18:39:50.156Z",
+      "updatedAt": "2026-12-14T18:39:50.156Z",
+      "status": "ga",
+      "categories": [
+        "Databases",
+        "Hybrid + multicloud"
+      ],
+      "services": [
+        "Azure Database for PostgreSQL"
+      ],
+      "updateTypes": [
+        "Feature"
+      ],
+      "gaDate": "2026-12",
+      "previewDate": null,
+      "tags": [
+        "databases",
+        "hybrid + multicloud",
+        "azure database for postgresql",
+        "feature"
+      ]
+    },
     {
       "id": "582477",
       "title": "Public Preview: PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL",
@@ -13630,33 +13657,6 @@
         "ai + machine learning",
         "analytics",
         "azure databricks",
-        "feature"
-      ]
-    },
-    {
-      "id": "566209",
-      "title": "Generally Available: New Powershell module:  Az.PostgreSQLFlexibleServer",
-      "description": "We’re excited to introduce the newly renamed Az.PostgreSQLFlexibleServer PowerShell module, delivering a more streamlined experience for you to manage Azure Database for PostgreSQL with PowerShell. Building on the capabilities of the previous Az.PostgreSql module, the updated module aligns with the new features in the 2026-01-01 preview REST API. This module brings support for PostgreSQL 18, elastic clusters for scalable workloads, and several enhancements designed to simplify management and improve operational efficiency. Whether you’re provisioning new deployments or managing complex environ",
-      "url": "https://azure.microsoft.com/updates?id=566209",
-      "publishedAt": "2026-07-01T17:19:25.823Z",
-      "updatedAt": "2026-07-01T17:19:25.823Z",
-      "status": "ga",
-      "categories": [
-        "Databases",
-        "Hybrid + multicloud"
-      ],
-      "services": [
-        "Azure Database for PostgreSQL"
-      ],
-      "updateTypes": [
-        "Feature"
-      ],
-      "gaDate": "2026-07",
-      "previewDate": null,
-      "tags": [
-        "databases",
-        "hybrid + multicloud",
-        "azure database for postgresql",
         "feature"
       ]
     }
