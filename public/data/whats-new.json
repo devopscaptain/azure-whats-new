@@ -1,8 +1,35 @@
 {
-  "lastUpdated": "2026-12-15T04:32:09.260Z",
+  "lastUpdated": "2026-12-16T03:29:33.163Z",
   "source": "api",
   "itemCount": 500,
   "items": [
+    {
+      "id": "583252",
+      "title": "Generally Available: Measure Synchronization Lag for Azure SQL Database Geo Replicas in the Azure Portal",
+      "description": "Use the *replication_lag_seconds* metric in Azure Monitor to determine the length of time a secondary lags behind the primary database. Learn more.",
+      "url": "https://azure.microsoft.com/updates?id=583252",
+      "publishedAt": "2026-12-15T19:03:39.838Z",
+      "updatedAt": "2026-12-15T19:03:39.838Z",
+      "status": "ga",
+      "categories": [
+        "Databases",
+        "Hybrid + multicloud"
+      ],
+      "services": [
+        "Azure SQL Database"
+      ],
+      "updateTypes": [
+        "Feature"
+      ],
+      "gaDate": "2026-12",
+      "previewDate": null,
+      "tags": [
+        "databases",
+        "hybrid + multicloud",
+        "azure sql database",
+        "feature"
+      ]
+    },
     {
       "id": "580100",
       "title": "Generally Available: Azure Database for PostgreSQL storage autogrow for Premium SSD v2",
@@ -13631,33 +13658,6 @@
         "feature",
         "compliance",
         "management"
-      ]
-    },
-    {
-      "id": "567194",
-      "title": "Generally available: Anthropic Claude Sonnet 5 on Azure Databricks",
-      "description": "Azure Databricks now supports Anthropic Claude Sonnet 5 through Azure Databricks AI Model Serving. Claude Sonnet 5 is Anthropic's most agentic Sonnet model to date, delivering near-Opus-level intelligence with Sonnet's cost efficiency and speed. Designed for coding, agentic workflows, and professional work at scale, it is a hybrid reasoning model with adaptive thinking on by default. Claude Sonnet 5's largest gains are in coding and agentic tasks, making it ideal for teams building long-running AI agents, automating multi-file software development, and running high-volume professional workflow",
-      "url": "https://azure.microsoft.com/updates?id=567194",
-      "publishedAt": "2026-07-02T22:21:51.298Z",
-      "updatedAt": "2026-07-02T22:21:51.298Z",
-      "status": "ga",
-      "categories": [
-        "AI + machine learning",
-        "Analytics"
-      ],
-      "services": [
-        "Azure Databricks"
-      ],
-      "updateTypes": [
-        "Feature"
-      ],
-      "gaDate": "2026-07",
-      "previewDate": null,
-      "tags": [
-        "ai + machine learning",
-        "analytics",
-        "azure databricks",
-        "feature"
       ]
     }
   ]
