@@ -1,8 +1,89 @@
 {
-  "lastUpdated": "2026-12-17T14:53:35.833Z",
+  "lastUpdated": "2026-12-18T14:42:43.752Z",
   "source": "api",
   "itemCount": 500,
   "items": [
+    {
+      "id": "583641",
+      "title": "Generally Available: Service Tags for Inbound Access Rules in network security perimeter",
+      "description": "Announcing the GA of 'Service Tags as inbound rules' support for third-party (3P) customers in Azure network security perimeter. Service Tags support for Third-Party (3P) resources in Azure network security perimeter is now generally available. This capability simplifies access management by allowing customers to use Azure Service Tags in network security perimeter access rules instead of managing dynamic IP allowlists. The result is easier access management, reduced operational overhead, and improved scalability for enterprise. Learn more.",
+      "url": "https://azure.microsoft.com/updates?id=583641",
+      "publishedAt": "2026-12-17T19:46:21.921Z",
+      "updatedAt": "2026-12-17T19:46:21.921Z",
+      "status": "ga",
+      "categories": [
+        "Networking"
+      ],
+      "services": [
+        "Azure Private Link"
+      ],
+      "updateTypes": [
+        "Feature",
+        "Security"
+      ],
+      "gaDate": "2026-12",
+      "previewDate": null,
+      "tags": [
+        "networking",
+        "azure private link",
+        "feature",
+        "security"
+      ]
+    },
+    {
+      "id": "583435",
+      "title": "Generally Available: SqlClient | AI Skill for SDS to MDS migration and MDS to latest MDS",
+      "description": "A new agent skill for GitHub Copilot, Claude Code, Codex, and Cursor migrates.NET applications from System.Data.SqlClient to Microsoft.Data.SqlClient, or upgrades older Microsoft.Data.SqlClient versions. It builds a baseline, maps release-note changes to your code, updates packages, namespaces, and configuration, and verifies the result, so teams can adopt stronger connection security and new database features without pausing feature work. Learn more.",
+      "url": "https://azure.microsoft.com/updates?id=583435",
+      "publishedAt": "2026-12-17T18:17:28.420Z",
+      "updatedAt": "2026-12-17T18:17:28.420Z",
+      "status": "ga",
+      "categories": [
+        "Databases",
+        "Hybrid + multicloud"
+      ],
+      "services": [
+        "Azure SQL Database"
+      ],
+      "updateTypes": [
+        "Feature"
+      ],
+      "gaDate": "2026-12",
+      "previewDate": null,
+      "tags": [
+        "databases",
+        "hybrid + multicloud",
+        "azure sql database",
+        "feature"
+      ]
+    },
+    {
+      "id": "571509",
+      "title": "Public Preview: Change Data Capture (CDC) for Azure Database for PostgreSQL elastic clusters",
+      "description": "CDC is now available in public preview for elastic clusters in Azure Database for PostgreSQL. You can capture and stream inserts, updates, and deletes from distributed PostgreSQL tables, enabling downstream systems to process incremental changes without repeatedly scanning or refreshing entire datasets. Built on PostgreSQL logical decoding and Citus support for distributed tables, CDC helps you create near-real-time data pipelines, synchronize operational and analytical systems, and power event-driven applications across sharded workloads. You can use this preview to evaluate CDC-compatible to",
+      "url": "https://azure.microsoft.com/updates?id=571509",
+      "publishedAt": "2026-12-17T16:34:18.852Z",
+      "updatedAt": "2026-12-17T16:34:18.852Z",
+      "status": "preview",
+      "categories": [
+        "Databases",
+        "Hybrid + multicloud"
+      ],
+      "services": [
+        "Azure Database for PostgreSQL"
+      ],
+      "updateTypes": [
+        "Feature"
+      ],
+      "gaDate": null,
+      "previewDate": "2026-12",
+      "tags": [
+        "databases",
+        "hybrid + multicloud",
+        "azure database for postgresql",
+        "feature"
+      ]
+    },
     {
       "id": "583252",
       "title": "Generally Available: Measure Synchronization Lag for Azure SQL Database Geo Replicas in the Azure Portal",
@@ -13573,91 +13654,6 @@
         "compliance",
         "security",
         "services"
-      ]
-    },
-    {
-      "id": "566732",
-      "title": "Generally Available: Azure Red Hat OpenShift in Chile Central",
-      "description": "Azure Red Hat OpenShift (ARO) is now generally available in Azure Chile Central, expanding regional availability for OpenShift deployments across South America. With the launch of Microsoft’s first Azure region in Chile, customers can now run fully managed OpenShift clusters closer to their users and data, improving performance and reducing latency for cloud-native applications. This new region enables organizations to deploy Kubernetes-based workloads while meeting local data residency and regulatory requirements. Built with multiple availability zones, Chile Central supports resilient, produ",
-      "url": "https://azure.microsoft.com/updates?id=566732",
-      "publishedAt": "2026-07-07T17:31:55.938Z",
-      "updatedAt": "2026-07-07T17:31:55.938Z",
-      "status": "ga",
-      "categories": [
-        "Containers"
-      ],
-      "services": [
-        "Azure Red Hat OpenShift"
-      ],
-      "updateTypes": [
-        "Feature",
-        "Open Source",
-        "Regions & Datacenters"
-      ],
-      "gaDate": "2026-06",
-      "previewDate": null,
-      "tags": [
-        "containers",
-        "azure red hat openshift",
-        "feature",
-        "open source",
-        "regions & datacenters"
-      ]
-    },
-    {
-      "id": "567085",
-      "title": "Generally Available: Microsoft Entra ID-based access for Azure Blob Storage SFTP",
-      "description": "Microsoft Entra ID-based access for Azure Blob Storage SFTP is now generally available in all regions. You can now use Entra ID identities including guest users via Entra External Identities to securely connect to Azure Blob Storage over SFTP, without provisioning or managing local SFTP users. Why it matters Eliminates the operational overhead of managing local SFTP users and credentials. Strengthens security with Entra ID authentication, MFA, and Conditional Access. Accelerates onboarding and enables secure external collaboration with partners and vendors via Entra External Identities (B2B). ",
-      "url": "https://azure.microsoft.com/updates?id=567085",
-      "publishedAt": "2026-07-06T15:54:08.513Z",
-      "updatedAt": "2026-07-06T15:54:08.513Z",
-      "status": "ga",
-      "categories": [
-        "Storage"
-      ],
-      "services": [
-        "Azure Blob Storage"
-      ],
-      "updateTypes": [
-        "Feature"
-      ],
-      "gaDate": "2026-06",
-      "previewDate": null,
-      "tags": [
-        "storage",
-        "azure blob storage",
-        "feature"
-      ]
-    },
-    {
-      "id": "566966",
-      "title": "Generally Available: Support 5x churn in Azure Site Recovery",
-      "description": "Azure Site Recovery now supports up to 5x churn (500 MB/s per VM). This major enhancement empowers customers to confidently run high IOPS workloads with Azure Site Recovery, ensuring robust disaster recovery for even the most demanding applications like databases, big data and analytics systems, etc. Learn More.",
-      "url": "https://azure.microsoft.com/updates?id=566966",
-      "publishedAt": "2026-07-06T15:00:33.567Z",
-      "updatedAt": "2026-07-06T15:00:33.567Z",
-      "status": "ga",
-      "categories": [
-        "Management and governance",
-        "Migration"
-      ],
-      "services": [
-        "Azure Site Recovery"
-      ],
-      "updateTypes": [
-        "Feature",
-        "Compliance",
-        "Management"
-      ],
-      "gaDate": "2026-07",
-      "previewDate": null,
-      "tags": [
-        "management and governance",
-        "migration",
-        "azure site recovery",
-        "feature",
-        "compliance",
-        "management"
       ]
     }
   ]
