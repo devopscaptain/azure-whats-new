@@ -1,8 +1,35 @@
 {
-  "lastUpdated": "2026-12-18T14:42:43.752Z",
+  "lastUpdated": "2026-12-19T13:52:25.626Z",
   "source": "api",
   "itemCount": 500,
   "items": [
+    {
+      "id": "583590",
+      "title": "Generally Available: Azure Databricks Private network gateway",
+      "description": "Private network gateway for Azure Databricks is now generally available. It connects Azure Databricks serverless compute to resources in a customer's virtual network (VNet), and to networks connected to it, through a single managed gateway. Customers can reach multiple private resources, send serverless egress through their own firewalls, and use stable source IP addresses that they can identify. Customers set up one connection instead of building separate infrastructure for each resource. Azure Databricks runs the gateway, and the customer's existing network controls still decide what serverl",
+      "url": "https://azure.microsoft.com/updates?id=583590",
+      "publishedAt": "2026-12-18T18:22:05.577Z",
+      "updatedAt": "2026-12-18T18:22:05.577Z",
+      "status": "ga",
+      "categories": [
+        "AI + machine learning",
+        "Analytics"
+      ],
+      "services": [
+        "Azure Databricks"
+      ],
+      "updateTypes": [
+        "Feature"
+      ],
+      "gaDate": "2026-12",
+      "previewDate": null,
+      "tags": [
+        "ai + machine learning",
+        "analytics",
+        "azure databricks",
+        "feature"
+      ]
+    },
     {
       "id": "583641",
       "title": "Generally Available: Service Tags for Inbound Access Rules in network security perimeter",
@@ -13623,35 +13650,6 @@
         "analytics",
         "event hubs",
         "feature",
-        "security",
-        "services"
-      ]
-    },
-    {
-      "id": "567212",
-      "title": "Generally Available: Confidential Computing support for Azure Event Hubs Dedicated",
-      "description": "Azure Event Hubs Dedicated now supports Confidential Computing, enabling organizations to protect streaming data while it is being processed in memory. By leveraging hardware-based trusted execution environments (TEEs), customers can help safeguard sensitive event-streaming workloads against unauthorized access, including access to data in use. This capability is designed for organizations with heightened security, privacy, and compliance requirements, allowing them to process highly sensitive streaming data with additional protection throughout the data lifecycle. Confidential Computing suppo",
-      "url": "https://azure.microsoft.com/updates?id=567212",
-      "publishedAt": "2026-07-07T17:33:53.800Z",
-      "updatedAt": "2026-07-07T17:33:53.800Z",
-      "status": "ga",
-      "categories": [
-        "Analytics"
-      ],
-      "services": [
-        "Event Hubs"
-      ],
-      "updateTypes": [
-        "Compliance",
-        "Security",
-        "Services"
-      ],
-      "gaDate": "2026-05",
-      "previewDate": null,
-      "tags": [
-        "analytics",
-        "event hubs",
-        "compliance",
         "security",
         "services"
       ]
