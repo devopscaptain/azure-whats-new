@@ -1,8 +1,62 @@
 {
-  "lastUpdated": "2026-12-21T17:37:00.555Z",
+  "lastUpdated": "2026-12-22T15:35:17.086Z",
   "source": "api",
   "itemCount": 500,
   "items": [
+    {
+      "id": "583697",
+      "title": "Generally Available: Vector data type support in mssql-python",
+      "description": "mssql-python 1.20.0 adds native support for the SQL Server vector data type, including float32 and float16 vectors, bulk copy, and Arrow. Python applications can read and write embeddings natively instead of as JSON strings, giving them the foundation for vector search and retrieval-augmented generation on Azure SQL Database and SQL Server 2025. Learn more.",
+      "url": "https://azure.microsoft.com/updates?id=583697",
+      "publishedAt": "2026-12-21T17:59:04.271Z",
+      "updatedAt": "2026-12-21T17:59:04.271Z",
+      "status": "ga",
+      "categories": [
+        "Databases",
+        "Hybrid + multicloud"
+      ],
+      "services": [
+        "Azure SQL Database"
+      ],
+      "updateTypes": [
+        "Feature"
+      ],
+      "gaDate": "2026-12",
+      "previewDate": null,
+      "tags": [
+        "databases",
+        "hybrid + multicloud",
+        "azure sql database",
+        "feature"
+      ]
+    },
+    {
+      "id": "583702",
+      "title": "Generally Available: Vector data type support in tedious for Node.js",
+      "description": "The tedious driver for Node.js now supports the SQL Server vector data type. Applications can send vector parameters and read vector columns natively, giving Node.js and TypeScript libraries the foundation to support vector search on Azure SQL Database and SQL Server 2025. Learn more.",
+      "url": "https://azure.microsoft.com/updates?id=583702",
+      "publishedAt": "2026-12-21T17:58:24.353Z",
+      "updatedAt": "2026-12-21T17:58:24.353Z",
+      "status": "ga",
+      "categories": [
+        "Databases",
+        "Hybrid + multicloud"
+      ],
+      "services": [
+        "Azure SQL Database"
+      ],
+      "updateTypes": [
+        "Feature"
+      ],
+      "gaDate": "2026-12",
+      "previewDate": null,
+      "tags": [
+        "databases",
+        "hybrid + multicloud",
+        "azure sql database",
+        "feature"
+      ]
+    },
     {
       "id": "583590",
       "title": "Generally Available: Azure Databricks Private network gateway",
@@ -13593,64 +13647,6 @@
         "management and governance",
         "azure chaos studio",
         "feature",
-        "services"
-      ]
-    },
-    {
-      "id": "566591",
-      "title": "Public Preview: Export historical data from Log Analytics workspace with Export jobs",
-      "description": "The Log Analytics Export job enables you to export historical data from a Log Analytics workspace to an Azure Storage account based on a specified query and time range. This allows you to extract only the data you need and move it to external systems for further processing or long-term retention. Key scenarios include: Compliance and audit – Export data from specific time periods to support audit requests, legal holds, and regulatory requirements. Security investigations – Extract relevant datasets for forensic analysis or integration with third-party SIEM solutions. Advanced analytics and mac",
-      "url": "https://azure.microsoft.com/updates?id=566591",
-      "publishedAt": "2026-07-07T17:37:55.305Z",
-      "updatedAt": "2026-07-07T17:37:55.305Z",
-      "status": "preview",
-      "categories": [
-        "DevOps",
-        "Management and governance"
-      ],
-      "services": [
-        "Azure Monitor"
-      ],
-      "updateTypes": [
-        "Feature",
-        "Services"
-      ],
-      "gaDate": null,
-      "previewDate": "2026-07",
-      "tags": [
-        "devops",
-        "management and governance",
-        "azure monitor",
-        "feature",
-        "services"
-      ]
-    },
-    {
-      "id": "567203",
-      "title": "Generally Available: Network Security Perimeter support for Azure Event Hubs",
-      "description": "Azure Event Hubs now supports Network Security Perimeter (NSP), enabling organizations to define a logical network isolation boundary for PaaS resources and control public network access through perimeter-based access rules. With Network Security Perimeter, you can help reduce data exfiltration risks by restricting access to Event Hubs namespaces and managing inbound and outbound connectivity using centralized security controls. This capability complements existing network security features and helps organizations implement consistent network isolation policies across Azure services. Network S",
-      "url": "https://azure.microsoft.com/updates?id=567203",
-      "publishedAt": "2026-07-07T17:35:19.931Z",
-      "updatedAt": "2026-07-07T17:35:19.931Z",
-      "status": "ga",
-      "categories": [
-        "Analytics"
-      ],
-      "services": [
-        "Event Hubs"
-      ],
-      "updateTypes": [
-        "Feature",
-        "Security",
-        "Services"
-      ],
-      "gaDate": "2025-07",
-      "previewDate": null,
-      "tags": [
-        "analytics",
-        "event hubs",
-        "feature",
-        "security",
         "services"
       ]
     }
