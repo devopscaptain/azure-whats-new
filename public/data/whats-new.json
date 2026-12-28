@@ -1,8 +1,65 @@
 {
-  "lastUpdated": "2026-12-27T15:05:52.515Z",
+  "lastUpdated": "2026-12-28T18:36:48.970Z",
   "source": "api",
   "itemCount": 500,
   "items": [
+    {
+      "id": "573861",
+      "title": "Generally Available: IPv6 support for Application Gateway WAF",
+      "description": "Pv6 support for Azure Application Gateway Web Application Firewall (WAF) is now generally available. WAF inspects and enforces policy on IPv6 traffic in dual-stack Application Gateway v2 deployments, so you can adopt IPv6 with the same protection you use for IPv4. Managed rule sets and custom rules with IPv6 address and range matching apply to IPv6 traffic, and WAF logs and monitoring include it. When a WAF policy is associated with a dual-stack Application Gateway, the same policy protects both IPv4 and IPv6 traffic. Geo-based custom rules for IPv6 traffic are available after you register the",
+      "url": "https://azure.microsoft.com/updates?id=573861",
+      "publishedAt": "2026-10-05T17:41:41.922Z",
+      "updatedAt": "2026-12-28T17:28:27.653Z",
+      "status": "ga",
+      "categories": [
+        "Networking",
+        "Security"
+      ],
+      "services": [
+        "Application Gateway",
+        "Web Application Firewall"
+      ],
+      "updateTypes": [
+        "Feature",
+        "Security"
+      ],
+      "gaDate": "2026-12",
+      "previewDate": "2026-10",
+      "tags": [
+        "networking",
+        "security",
+        "application gateway",
+        "web application firewall",
+        "feature"
+      ]
+    },
+    {
+      "id": "583246",
+      "title": "Public Preview: One click upgrade to Hyperscale",
+      "description": "The new upgrade to Azure SQL Database Hyperscale experience in SQL Server Management Studio (SSMS) provides an integrated, end-to-end path to modernize SQL Server databases to Azure. Directly from SSMS, you can assess your databases for Hyperscale readiness, understand compatibility issues and migration issues, provision the target Azure SQL Database, and migrate your database through a guided workflow. By bringing assessment, target configuration, and migration into the tool DBAs already use, the experience simplifies the journey to Hyperscale and reduces the need to navigate multiple tools a",
+      "url": "https://azure.microsoft.com/updates?id=583246",
+      "publishedAt": "2026-12-28T16:59:02.480Z",
+      "updatedAt": "2026-12-28T16:59:02.480Z",
+      "status": "preview",
+      "categories": [
+        "Databases",
+        "Hybrid + multicloud"
+      ],
+      "services": [
+        "Azure SQL Database"
+      ],
+      "updateTypes": [
+        "Feature"
+      ],
+      "gaDate": null,
+      "previewDate": "2026-12",
+      "tags": [
+        "databases",
+        "hybrid + multicloud",
+        "azure sql database",
+        "feature"
+      ]
+    },
     {
       "id": "583697",
       "title": "Generally Available: Vector data type support in mssql-python",
@@ -8584,36 +8641,6 @@
       ]
     },
     {
-      "id": "573861",
-      "title": "Public Preview: IPv6 Support for Application Gateway WAF",
-      "description": "Announcing the Public Preview of IPv6 support for Application Gateway WAF. Application Gateway Web Application Firewall (WAF) now supports inspection and enforcement for IPv6 traffic in Public Preview, marking a major step forward in modernizing the platform for dual‑stack environments. As IPv6 adoption accelerates globally due to IPv4 exhaustion and modern connectivity requirements, this enhancement enables customers to embrace IPv6 without compromising their security posture. With this update, Application Gateway WAF extends its full protection stack -including managed rule sets, custom rule",
-      "url": "https://azure.microsoft.com/updates?id=573861",
-      "publishedAt": "2026-10-05T17:41:41.922Z",
-      "updatedAt": "2026-10-05T17:41:41.922Z",
-      "status": "preview",
-      "categories": [
-        "Networking",
-        "Security"
-      ],
-      "services": [
-        "Application Gateway",
-        "Web Application Firewall"
-      ],
-      "updateTypes": [
-        "Feature",
-        "Security"
-      ],
-      "gaDate": null,
-      "previewDate": "2026-10",
-      "tags": [
-        "networking",
-        "security",
-        "application gateway",
-        "web application firewall",
-        "feature"
-      ]
-    },
-    {
       "id": "571504",
       "title": "Public Preview:  Major version upgrades (MVU) for Azure Database for PostgreSQL elastic clusters",
       "description": "MVUs are now available for elastic clusters in Azure Database for PostgreSQL. You can upgrade an existing elastic cluster to a supported newer PostgreSQL version in place without provisioning a replacement cluster, migrating distributed data, or changing your application connection endpoint. This managed upgrade experience helps reduce the downtime, complexity, and operational effort associated with traditional migration-based upgrades. You can use MVUs to keep distributed PostgreSQL workloads on supported versions and adopt the latest PostgreSQL and Citus performance improvements, capabilitie",
@@ -13617,35 +13644,6 @@
         "application gateway",
         "azure front door",
         "web application firewall",
-        "feature",
-        "services"
-      ]
-    },
-    {
-      "id": "567184",
-      "title": "Public Preview: Azure Chaos Studio Workspaces and Scenarios",
-      "description": "Azure Chaos Studio now supports Workspaces and Scenarios, a faster, application-centric way to validate how your workloads hold up during real outages. Point a Workspace at your application's scope—a subscription, resource group, or service group—and Chaos Studio discovers the resources inside it and recommends Scenarios: preconfigured tests that reproduce real-world outage patterns. Select a Scenario, and Chaos Studio injects the right faults, in the right order, across every affected resource, then produces a Scenario report showing exactly what happened. With Workspaces and Scenarios, you c",
-      "url": "https://azure.microsoft.com/updates?id=567184",
-      "publishedAt": "2026-07-07T17:40:32.073Z",
-      "updatedAt": "2026-07-07T17:40:32.073Z",
-      "status": "preview",
-      "categories": [
-        "Analytics",
-        "Management and governance"
-      ],
-      "services": [
-        "Azure Chaos Studio"
-      ],
-      "updateTypes": [
-        "Feature",
-        "Services"
-      ],
-      "gaDate": null,
-      "previewDate": "2026-07",
-      "tags": [
-        "analytics",
-        "management and governance",
-        "azure chaos studio",
         "feature",
         "services"
       ]
